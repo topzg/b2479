@@ -10,6 +10,9 @@ img_path = os.path.join(src_path, 'img_site.json')
 
 app = Flask(__name__)
 
+
+
+
 LANGUAGES = {
    'en': 'English',
    'es': 'Español'
